@@ -1,0 +1,236 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+
+.Nav {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding-top: 20px;
+    padding-bottom: 20px;
+    background-color: #1F2937;
+}
+
+h2 {
+    color: white;
+    margin: 0;
+    font-weight: bold;
+    font-size: 45px; /* I HAD FORGOTTEN HOW THE H2 WAS STYLE I WANNA MAKE IT BIGGER HOW?*/
+}
+
+.Nav-Links {
+    display: flex;
+    gap: 24px;
+}
+
+a {
+    color: white;
+    text-decoration: none;
+    font-size: 18px;
+}
+
+.container {
+    display: flex;
+    flex-direction: column;
+    color: white;
+    width: 400px;
+
+}
+
+h1 {
+    font-weight: bold;
+    font-size: 30px;
+    margin: 0;
+    color: white;
+}
+
+button {
+    background-color: #4585ED;
+    color: white;
+    border: none;
+    border-radius: 6px;
+    font-weight: bold;
+    width: 115px;
+    padding: 10px ;
+}
+
+
+.Face{
+    display: flex;
+    background-color: #1F2937;
+    justify-content: space-between;
+    align-items: center;
+    padding-top: 100px;
+    padding-bottom: 100px;
+}
+
+.Face p {
+    font-size: 18px;
+    color: white;
+    margin: 0;
+}
+
+
+.img {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background-color: #6F767E;
+    color: white;
+    text-align: center;  /*its still the same lol why?*/
+ /*why this*/
+    width: 480px;
+    height: 240px;
+}
+
+
+.Nav, .Face {
+    padding-left: 150px;
+    padding-right: 150px;
+}
+
+
+
+
+/* CSS FOR THE 2ND PART */
+
+.second {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    text-align: center;
+    color: black;
+    background-color: white;
+    margin-top: 45px;
+    font-weight: bold;
+    /* padding-left: 150px;    /* why the fuck does these 2 affect the third class div i had that div is outside SECOND?;*/
+   /* padding-right: 150px;  AND THERES NO POITN TO THEM ANYWAYS NOTHIGN CHANGES */
+}
+
+.cards {
+    display: flex;
+    justify-content: center;
+    margin-top: 35px;
+    gap: 75px;
+
+}
+
+
+.box {
+    display: flex;
+    flex-direction: column;
+    flex-wrap: wrap;
+    width: 140px;
+}
+
+
+.cardlar {
+    border: 4px solid cyan;
+    height: 140px;
+    width: 140px;
+    border-radius: 12px;
+}
+
+
+
+
+/* CSS for the 3rd part */
+
+.third {
+    display: flex;
+    justify-content: center;
+    padding: 100px 0;
+    background-color: lightgray;
+    margin-top: 100px;
+}
+
+    .quote {
+        display: flex;
+        flex-direction: column;
+        max-width: 800px; /* Keeps the quote from stretching 100 miles wide across large monitors */
+    }
+
+    .quote-text {
+        font-size: 36px;
+        font-weight: 300; /* Light/italic look typical for quotes */
+        font-style: italic;
+        color: #1F2937;
+        margin: 0 0 16px 0;
+    }
+
+    .quote-author {
+        font-size: 24px;
+        font-weight: bold;
+        color: #1F2937;
+        align-self: flex-end; /* This is the correct way to push the author name to the right side of the flex container! */
+        margin: 0;
+    }
+
+
+
+
+    /* CSS FOR THE 4TH PART */
+
+
+    .fourth {
+    padding: 100px 160px;
+    background-color: white;
+}
+
+
+    .blue {
+     background-color: #3882F6;
+     color: white;
+     display: flex;
+     justify-content: space-between;
+     align-items: center;
+     padding: 50px 80px;
+     border-radius: 12px;
+    }
+
+    .text {
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+    }
+
+    .text h1 {
+        font-size: 24px;
+        margin: 0;
+    }
+
+    .text p {
+        font-size: 16px;
+        color: #E5E7EB;
+        margin: 0;
+    }
+
+    .signup {
+        background-color: #3882F6;
+        color: white;
+        border: 2px solid white;
+        border-radius: 8px;
+        padding: 8px 32px;
+        font-weight: bold;
+        font-size: 16px;
+        cursor: pointer;
+        white-space: nowrap;
+    }
+
+
+
+
+    /*STYLING FOR THE FINAL FUCKING FOOTER YOOOO*/
+
+   .footer {
+       background-color: #1F2937;
+       padding: 25px 70px;
+   }
+
+   .footer p {
+       color: white;
+       text-align: center;
+   }
